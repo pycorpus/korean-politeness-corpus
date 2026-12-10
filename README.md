@@ -1,7 +1,5 @@
 # Korean Politeness Corpus
 
-> **[TO FILL]** Replace `XXXXXXX` with the Zenodo DOI after the first release, then delete this line.
-
 ## Overview
 
 The Korean Politeness Corpus contains 10,515 posts from Korean local-government civil-complaint boards (민원 게시판), each rated for politeness by human annotators. Every post was rated by five annotators (six for 200 posts) on an integer scale from −5 to +5. Each post also carries a normalized score and a three-way label: polite, neutral, or non-polite.
@@ -124,7 +122,7 @@ This dataset is released under the [Creative Commons Attribution-NonCommercial 4
 
 If you use this dataset, please cite it as follows.
 
-Cho, Yongjoon, and Hee-Don Ahn. 2026. Korean Politeness Corpus (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+Cho, Yongjoon, and Hee-Don Ahn. 2026. Korean Politeness Corpus (Version 1.0) [Data set]. https://github.com/pycorpus/korean-politeness-corpus
 
 ```bibtex
 @dataset{cho_ahn_2026_kpc,
@@ -132,7 +130,6 @@ Cho, Yongjoon, and Hee-Don Ahn. 2026. Korean Politeness Corpus (Version 1.0) [Da
   title     = {Korean Politeness Corpus},
   year      = {2026},
   version   = {1.0},
-  publisher = {Zenodo},
-  doi       = {10.5281/zenodo.XXXXXXX}
+  url       = {https://github.com/pycorpus/korean-politeness-corpus}
 }
 ```

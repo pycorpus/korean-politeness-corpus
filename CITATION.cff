@@ -10,4 +10,4 @@ authors:
   - family-names: "Ahn"
     given-names: "Hee-Don"
 license: CC-BY-NC-4.0
-doi: "10.5281/zenodo.XXXXXXX"
+repository-code: "https://github.com/pycorpus/korean-politeness-corpus"
