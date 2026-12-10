@@ -13,7 +13,7 @@
   ],
   "sampling": "full title and body",
   "n_documents": 10515,
-  "version": "1.0"
+  "version": "1.0.1"
  },
  "documents": [
   {
@@ -34218,7 +34218,7 @@
    }
   },
   {
-   "id": "B1-0595",
+   "id": "B1-0596",
    "date": "2019-10-14",
    "title": "보건소",
    "content": [

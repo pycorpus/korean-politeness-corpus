@@ -116,6 +116,11 @@ One row per post. The columns are `id, date, title, content, normalized_score, b
 - `LICENSE`: license notice
 - `CITATION.cff`: citation metadata, which GitHub shows as "Cite this repository"
 
+## Version history
+
+- **1.0.1** (2026-12-10): Fixed a duplicate document ID. Two different posts were both labelled `B1-0595`; the post dated 2019-10-14 (title "보건소") is now `B1-0596`. No text or ratings were changed.
+- **1.0** (2026-12-10): First public release.
+
 ## License
 
 This dataset is released under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). You may share and adapt it for non-commercial purposes, provided you give appropriate credit.
@@ -124,14 +129,14 @@ This dataset is released under the [Creative Commons Attribution-NonCommercial 4
 
 If you use this dataset, please cite it as follows.
 
-Cho, Yongjoon, and Hee-Don Ahn. 2026. Korean Politeness Corpus (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25032136
+Cho, Yongjoon, and Hee-Don Ahn. 2026. Korean Politeness Corpus (Version 1.0.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25032136
 
 ```bibtex
 @dataset{cho_ahn_2026_kpc,
   author    = {Cho, Yongjoon and Ahn, Hee-Don},
   title     = {Korean Politeness Corpus},
   year      = {2026},
-  version   = {1.0},
+  version   = {1.0.1},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.25032136}
 }
