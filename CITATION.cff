@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Korean Politeness Corpus"
+version: "1.0"
+date-released: "2026-12-10"
+authors:
+  - family-names: "Cho"
+    given-names: "Yongjoon"
+  - family-names: "Ahn"
+    given-names: "Hee-Don"
+license: CC-BY-NC-4.0
+doi: "10.5281/zenodo.XXXXXXX"
